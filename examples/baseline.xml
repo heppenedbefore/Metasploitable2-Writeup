@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<!-- Synthetic fixture inspired by observed service types; not raw scan evidence. -->
+<nmaprun><host><status state="up"/><address addr="192.0.2.10" addrtype="ipv4"/><ports>
+<port protocol="tcp" portid="21"><state state="open"/><service name="ftp" product="vsftpd" version="2.3.4"/></port>
+<port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="4.7p1"/></port>
+<port protocol="tcp" portid="80"><state state="open"/><service name="http" product="Apache" version="2.2.8"/></port>
+<port protocol="tcp" portid="3306"><state state="open"/><service name="mysql" product="MySQL" version="5.0.51a"/></port>
+<port protocol="tcp" portid="9999"><state state="closed"/></port>
+</ports></host></nmaprun>

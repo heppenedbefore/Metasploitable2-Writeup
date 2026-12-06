@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<!-- Synthetic fixture only. No remediation or real retest is claimed. -->
+<nmaprun><host><status state="up"/><address addr="192.0.2.10" addrtype="ipv4"/><ports>
+<port protocol="tcp" portid="21"><state state="closed"/></port>
+<port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="example-updated"/></port>
+<port protocol="tcp" portid="80"><state state="open"/><service name="http" product="Apache" version="2.2.8"/></port>
+<port protocol="tcp" portid="443"><state state="open"/><service name="https"/></port>
+</ports></host></nmaprun>
